@@ -6,16 +6,16 @@ Most audit scrambles and security reviews come down to the same problem: the evi
 
 ## Projects
 
-**[questionnaire-assistant](https://github.com/kathydelgesso-png/questionnaire-assistant)**
+**[questionnaire-assistant](https://github.com/kathydelgesso/questionnaire-assistant)**
 Drafts answers to security questionnaires from a policy library. Every answer cites its source, and anything the policies don't cover is flagged for review.
 
-**[evidence-collector](https://github.com/kathydelgesso-png/evidence-collector)**
+**[evidence-collector](https://github.com/kathydelgesso/evidence-collector)**
 Checks that main requires a pull request with one approving review, and records pass or fail as evidence.
 
-**[vendor-risk-assistant](https://github.com/kathydelgesso-png/vendor-risk-assistant)**
+**[vendor-risk-assistant](https://github.com/kathydelgesso/vendor-risk-assistant)**
 Rates vendor security documents against a plain-language checklist, cites the evidence, and writes a one page risk summary with follow-up questions for the vendor.
 
-**[policy-as-code](https://github.com/kathydelgesso-png/policy-as-code)**
+**[policy-as-code](https://github.com/kathydelgesso/policy-as-code)**
 Rego and Conftest checks that flag public access, missing encryption, and missing owner tags in sample Terraform.
 
 ## How I build
