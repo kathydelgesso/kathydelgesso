@@ -12,7 +12,7 @@ Drafts answers to security questionnaires from a policy library. Every answer ci
 **[evidence-collector](https://github.com/kathydelgesso-png/evidence-collector)**
 Checks that main requires a pull request with one approving review, and records pass or fail as evidence.
 
-**[vendor-risk-assistant](https://github.com/kathydelgesso-png/vendor-risk-assistant)** (in progress)
+**[vendor-risk-assistant](https://github.com/kathydelgesso-png/vendor-risk-assistant)**
 Rates vendor security documents against a plain-language checklist, cites the evidence, and writes a one page risk summary with follow-up questions for the vendor.
 
 **[policy-as-code](https://github.com/kathydelgesso-png/policy-as-code)** (planned)
